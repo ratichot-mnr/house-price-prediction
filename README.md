@@ -11,3 +11,9 @@ Throughout the process, I focused not only on building the model but also on und
 This project gave me hands-on experience with the full workflow, from data preparation to model evaluation. It also helped me see how data analysis can be applied to real-world problems like property price estimation.
 
 #### Overall, this project is part of my learning journey, but it reflects the basic approach used in real-world data analysis and predictive modeling.
+
+## Notes
+
+This project was developed as part of my learning journey, where I followed along with tutorials and applied the concepts on my own. There may be some misunderstandings or areas that can be improved.
+
+I appreciate any feedback and will continue improving my skills.
